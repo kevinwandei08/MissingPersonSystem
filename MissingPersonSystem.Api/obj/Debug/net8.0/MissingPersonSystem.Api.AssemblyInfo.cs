@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MissingPersonSystem.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4a4eed72820e048ebff234ee18bf056f62d4607")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bbb9bd2598ba59f77523d18170afa82a2193264d")]
 [assembly: System.Reflection.AssemblyProductAttribute("MissingPersonSystem.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MissingPersonSystem.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
