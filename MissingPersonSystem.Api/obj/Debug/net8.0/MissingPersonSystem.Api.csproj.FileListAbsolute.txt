@@ -103,3 +103,4 @@ C:\Users\kevin\MissingPersonSystem\MissingPersonSystem.Api\obj\Debug\net8.0\refi
 C:\Users\kevin\MissingPersonSystem\MissingPersonSystem.Api\obj\Debug\net8.0\MissingPersonSystem.Api.pdb
 C:\Users\kevin\MissingPersonSystem\MissingPersonSystem.Api\obj\Debug\net8.0\MissingPersonSystem.Api.genruntimeconfig.cache
 C:\Users\kevin\MissingPersonSystem\MissingPersonSystem.Api\obj\Debug\net8.0\ref\MissingPersonSystem.Api.dll
+C:\Users\kevin\MissingPersonSystem\MissingPersonSystem.Api\obj\Debug\net8.0\MissingPersonSystem.Api.sourcelink.json

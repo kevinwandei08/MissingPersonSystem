@@ -1,0 +1,26 @@
+# ==========================================
+# 1. Frontend Ignores (missing-person-ui)
+# ==========================================
+missing-person-ui/node_modules/
+missing-person-ui/dist/
+missing-person-ui/.env.local
+missing-person-ui/.env.development.local
+missing-person-ui/.env.production.local
+
+# ==========================================
+# 2. Backend Ignores (MissingPersonSystem.Api)
+# ==========================================
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ==========================================
+# 3. Environment & OS Ignores
+# ==========================================
+.env
+.DS_Store
+Thumbs.db
+.vscode/
